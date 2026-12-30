@@ -1,0 +1,2 @@
+College Notice: All students are informed that classes will start at 9 AM.
+Instruction: All students must carry their ID cards.
